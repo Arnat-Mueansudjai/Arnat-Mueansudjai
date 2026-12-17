@@ -16,15 +16,38 @@
 
 ---
 
-### 🚀 Featured AI & Computer Vision Projects
+### 🚀 Featured Projects
 
-| Project | Achievement / Role | Tech Highlights |
-| :--- | :--- | :--- |
-| **Matchanu** | 1st Place, 5th KU Kamphaeng Saen Innovation Contest (2026) & TED Fellow Competitor | ML water condition prediction (DO, pH, temp, turbidity) & edge hardware integration |
-| **Intelligent Physical Therapy Assistant** | Presentation Round Finalist & Grant Recipient, NSC 2026 | Custom **YOLOv8 Pose** (6,800 annotated frames), **FastAPI**, **React 19** |
-| **AIN** | 1st Runner-Up (Prototype), Sriracha Hackathon 2026 | Project Lead: Computer vision & hardware system design (Chonburi / EEC) |
-| **Nonnumva (ครูน้ำว้า)** | Honorable Mention, KU AI Pioneers: Forward Challenge #2 (2026) | Computer vision, **Ollama** (Tesla T4 VM), **Cloud Run**, **Cloud SQL**, **Live2D** |
-| **StepAble** | Backend & CV Engineer | Obstacle warning CV, pathfinding algorithms, **FastAPI** |
+#### 1. Matchanu — Water Condition Prediction & Edge System
+- **Recognition & Role:** **1st Place**, 5th Kasetsart University Kamphaeng Saen Innovation Contest (2026) & **TED Fellow** Competitor | ML Modeling & Hardware
+- **Overview:** Trained machine learning models to predict suitable water conditions for fish farming from sensor data (**DO, pH, temperature, turbidity**) along with hardware system work.
+- **Tech Stack:** `Python` `Machine Learning` `Sensors (DO, pH, Temp, Turbidity)` `Hardware`
+
+#### 2. Intelligent Physical Therapy Assistant
+- **Recognition & Role:** **Presentation Round Finalist & Development Grant Recipient**, National Software Contest (NSC) 2026 | Pose Estimation & Full-Stack App
+- **Overview:** Built a physical therapy tracking application using a custom-trained **YOLOv8 Pose** model (**6,800 annotated frames**) to evaluate joint range of motion with audio feedback, paired with a **FastAPI** backend and **React 19** frontend.
+- **Tech Stack:** `Python` `YOLOv8 Pose` `FastAPI` `React 19`
+
+#### 3. AIN — Environmental & Water Monitoring System
+- **Recognition & Role:** **1st Runner-Up (Prototype Category)**, Sriracha Hackathon 2026 | **Project Lead** (Computer Vision & Hardware System Design)
+- **Overview:** Led system design focusing on computer vision and hardware architecture for environmental and water issues in the **Chonburi / EEC** region.
+- **Tech Stack:** `Computer Vision` `Hardware System Design`
+
+#### 4. Nonnumva (ครูน้ำว้า) — Multimodal AI Assistant
+- **Recognition & Role:** **Honorable Mention (รางวัลชมเชย)**, KU AI Pioneers: Forward Challenge #2 ("ผู้กล้าท้า AI #2", 2026) | AI Pipeline, Cloud Deployment & Live2D Avatar
+- **Overview:** Built an AI assistant system featuring a **Live2D** avatar and backend/inference services deployed with **FastAPI**, **React**, **Google Cloud Run**, **Cloud SQL**, and a **Tesla T4** VM running **Ollama**.
+- **Tech Stack:** `Python` `FastAPI` `React` `Ollama` `Google Cloud Run` `Cloud SQL` `Live2D`
+
+#### 5. StepAble — AI Pedestrian Navigation
+- **Recognition & Role:** Backend, Pathfinding & Computer Vision Obstacle Warning
+- **Overview:** Developed backend APIs with **FastAPI**, pathfinding algorithms, and computer vision obstacle warning features for pedestrian navigation.
+- **Tech Stack:** `Python` `FastAPI` `Pathfinding Algorithms` `Computer Vision`
+
+#### 6. Additional ML, CV, Data & Engineering Projects
+- **Facial Anti-Spoofing & Eye-Gaze Tracking API:** Built with `FastAPI`, `MediaPipe Face Landmarker`, `OpenCV`, and `MiniFAS_4.0_Strong.onnx` (`ONNX Runtime`).
+- **8-Class Visual Object Detection Benchmark:** Trained and evaluated `RT-DETR` and `Faster R-CNN` models on Kaggle.
+- **Tabular Classification & Clustering:** Built an `XGBoost` + `scikit-learn` pipeline on BRFSS 2015 data and K-means clustering pipelines.
+- **Web, Mobile & Database Systems:** Built full-stack web/mobile applications (`React`, `React Native`, `Node.js / Express`, `PHP`, `C# / .NET`) and database systems (`SQL Server`, `PostgreSQL`, `MySQL`, `MongoDB`).
 
 ---
 
@@ -43,7 +66,7 @@
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
 </p>
 
-#### 🧠 AI, Computer Vision & Data Science
+#### 🧠 Frameworks, Libraries & ML/Data Platforms
 <p align="left">
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
   <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
@@ -53,10 +76,13 @@
   <img src="https://img.shields.io/badge/ONNX-005CED?style=for-the-badge&logo=onnx&logoColor=white" />
   <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
   <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/Ollama-111827?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Weka-6D4C41?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black" />
+  <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" />
   <img src="https://img.shields.io/badge/Looker_Studio-4285F4?style=for-the-badge&logo=googleanalytics&logoColor=white" />
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
 </p>
-
-* **Additional ML / CV / Data Tools:** `Ultralytics (YOLOv8 / Pose)`, `RT-DETR`, `MediaPipe Face Landmarker`, `Depth Anything V2`, `SAM 2`, `XGBoost`, `Weka`, `Ollama`, `Google Colab`, `Kaggle`, `Microsoft Excel`
 
 #### 🌐 Backend, Web & Mobile
 <p align="left">
@@ -94,22 +120,19 @@
   <img src="https://img.shields.io/badge/WSL-4EAA25?style=for-the-badge&logo=linux&logoColor=white" />
 </p>
 
-#### 🛡️ Cybersecurity, Virtualization & Edge Hardware
+#### 🔌 Edge Hardware
 <p align="left">
-  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" />
-  <img src="https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white" />
-  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
   <img src="https://img.shields.io/badge/Raspberry_Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white" />
   <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" />
 </p>
 
-* **Hardware & Forensics/OSINT:** `PLC`, `ADS1115`, `DO / pH / Temperature (DS18B20) / Turbidity Sensors`, `exiftool`, `binwalk`, `steghide`, `MP3Stego`
-
----
-
-### 📊 GitHub Stats
-
-<div align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=Arnat-Mueansudjai&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arnat-Mueansudjai&layout=compact&theme=tokyonight&hide_border=true" />
-</div>
+#### 🛡️ Cybersecurity & Digital Forensics Tools
+<p align="left">
+  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" />
+  <img src="https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white" />
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
+  <img src="https://img.shields.io/badge/exiftool-4B5563?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/binwalk-4B5563?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/steghide-4B5563?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/MP3Stego-4B5563?style=for-the-badge" />
+</p>
