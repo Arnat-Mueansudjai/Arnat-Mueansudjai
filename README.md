@@ -1,6 +1,6 @@
 <div align="center">
 
-# ARNat Mueansudjai
+# Arnat Mueansudjai
 
 ### Full-Stack Developer · AI & Computer Vision
 
