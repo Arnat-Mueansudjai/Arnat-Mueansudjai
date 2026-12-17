@@ -1,138 +1,180 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Hi+there%2C+I'm+Arnat+Mueansudjai!;AI+Engineering+%7C+Computer+Vision+%7C+Data+Science;Building+End-to-End+AI+%26+Edge+Systems" alt="Typing SVG" />
+
+# ARNat Mueansudjai
+
+### AI Engineer in the making · Computer Vision · Data Science
+
+**Turning data and ideas into useful, end-to-end products.**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arnat-mueansudjai-a126b3375/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Arnat-Mueansudjai)
+[![Focus](https://img.shields.io/badge/Focus-AI%20%2F%20CV%20%2F%20Data-6C63FF?style=flat-square)](#what-i-work-on)
+[![Open to opportunities](https://img.shields.io/badge/Open%20to-Opportunities-2EA44F?style=flat-square)](https://www.linkedin.com/in/arnat-mueansudjai-a126b3375/)
+
+<br />
+
+*Digital Science and Technology undergraduate & Teaching Assistant*<br />
+*Kasetsart University, Sriracha Campus*
+
 </div>
 
-<p align="center">
-  Third-year <b>Digital Science and Technology</b> undergraduate & Teaching Assistant at <b>Kasetsart University (Sriracha Campus)</b>.<br/>
-  Focused on data preprocessing, deep learning, real-time computer vision pipelines, and edge hardware integration.
-</p>
+---
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/arnat-mueansudjai-a126b3375/"><img src="https://img.shields.io/badge/LinkedIn-Arnat%20Mueansudjai-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://github.com/Arnat-Mueansudjai"><img src="https://img.shields.io/badge/GitHub-Arnat--Mueansudjai-181717?style=flat-square&logo=github" alt="GitHub" /></a>
-  <img src="https://img.shields.io/badge/Focus-AI%20%7C%20CV%20%7C%20Data%20Science-007ACC?style=flat-square" alt="Focus" />
-  <img src="https://img.shields.io/badge/Status-Open%20to%20Opportunities-2EA44F?style=flat-square" alt="Status" />
-</p>
+<div align="center">
+  <img src="images/1790273042382.jpg" alt="Presenting the Matchanu fish-farming monitoring project" width="82%" />
+  <br />
+  <sub>Presenting Matchanu — a data-driven water monitoring system for fish farming</sub>
+</div>
+
+<br />
+
+<div align="center">
+
+| 🏆 **1st Place** | 🌱 **1st Runner-Up** | 🧠 **AI & Computer Vision** |
+|:---:|:---:|:---:|
+| KU Kamphaeng Saen Innovation Contest 2026 | Sriracha Hackathon 2026 · Prototype | From model training to real-world systems |
+
+</div>
+
+## About
+
+I am a third-year **Digital Science and Technology** student and Teaching Assistant at **Kasetsart University (Sriracha Campus)**. I enjoy building practical systems that connect **machine learning, computer vision, APIs, and edge hardware**.
+
+My work spans the full development path: preparing data, training and evaluating models, building backend services and user-facing applications, and integrating with sensors or deployment infrastructure.
+
+## Featured work
+
+### 🐟 Matchanu · Water Condition Prediction & Edge System
+**1st Place — 5th Kasetsart University Kamphaeng Saen Innovation Contest (2026)** · TED Fellow Competitor
+
+Developed machine-learning models to predict suitable fish-farming water conditions from **dissolved oxygen, pH, temperature, and turbidity** sensor data, alongside the system's hardware work.
+
+`Python` `Machine Learning` `Sensor Data` `Edge Hardware`
+
+### 🦿 Intelligent Physical Therapy Assistant
+**Presentation-round finalist & development grant recipient — National Software Contest (NSC) 2026**
+
+Built a physical-therapy tracking application using a custom-trained **YOLOv8 Pose** model and **6,800 annotated frames** to assess joint range of motion, with audio feedback and a full-stack application.
+
+`YOLOv8 Pose` `FastAPI` `React 19` `Python`
+
+### 🌊 AIN · Environmental & Water Monitoring
+**1st Runner-Up — Sriracha Hackathon 2026 · Prototype Category** · Project Lead
+
+Led computer-vision and hardware system design for environmental and water challenges in the **Chonburi / EEC** region.
+
+`Computer Vision` `System Design` `Hardware`
+
+### 🎙️ Nonnumva (ครูน้ำว้า) · Multimodal AI Assistant
+**Honorable Mention — KU AI Pioneers: Forward Challenge #2 (2026)**
+
+Created an AI assistant with a **Live2D** avatar, backend and inference services, and cloud deployment.
+
+`FastAPI` `React` `Ollama` `Google Cloud Run` `Cloud SQL` `Live2D`
+
+### 🧭 StepAble · AI Pedestrian Navigation
+
+Developed backend APIs, pathfinding, and computer-vision obstacle warnings for a pedestrian navigation system.
+
+`FastAPI` `Pathfinding` `Computer Vision`
+
+<details>
+<summary><strong>More projects</strong></summary>
+<br />
+
+- **Facial Anti-Spoofing & Eye-Gaze Tracking API** — FastAPI, MediaPipe Face Landmarker, OpenCV, and ONNX Runtime.
+- **Visual Object Detection Benchmark** — trained and evaluated RT-DETR and Faster R-CNN on an eight-class dataset.
+- **Tabular ML & Clustering** — XGBoost and scikit-learn pipelines using BRFSS 2015 data, plus K-means clustering.
+- **Web, Mobile & Database Applications** — full-stack projects across React, React Native, Node.js / Express, PHP, C# / .NET, and SQL/NoSQL databases.
+
+</details>
+
+## Moments
+
+<div align="center">
+  <table>
+    <tr>
+      <td align="center" width="33%">
+        <img src="images/1790273043014.jpg" alt="Team receiving the Sriracha Hackathon 2026 runner-up award" width="100%" />
+        <sub><b>Sriracha Hackathon 2026</b><br />Prototype category · 1st Runner-Up</sub>
+      </td>
+      <td align="center" width="33%">
+        <img src="images/1796356272312.jpg" alt="Innovation contest award trophy" width="100%" />
+        <sub><b>Innovation Contest 2026</b><br />A moment worth remembering</sub>
+      </td>
+      <td align="center" width="33%">
+        <img src="images/1790273042382.jpg" alt="Presenting the Matchanu project" width="100%" />
+        <sub><b>Matchanu</b><br />Presenting an AI-powered water monitoring system</sub>
+      </td>
+    </tr>
+  </table>
+</div>
+
+## What I work on
+
+<div align="center">
+
+| **AI & Data** | **Product Engineering** | **Systems & Infrastructure** |
+|:---:|:---:|:---:|
+| Machine Learning · Deep Learning<br />Computer Vision · Data Preparation<br />Model Evaluation · Analytics | FastAPI · React · React Native<br />Node.js · Express · Laravel<br />Web & Mobile Applications | Docker · Google Cloud<br />SQL & NoSQL Databases<br />Raspberry Pi · ESP32 |
+
+</div>
+
+<details>
+<summary><strong>Tools & technologies</strong></summary>
+<br />
+
+**Languages**<br />
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![C Sharp](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+
+**AI, ML & Data**<br />
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
+![YOLO](https://img.shields.io/badge/YOLOv8-111F68?style=flat-square)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![ONNX](https://img.shields.io/badge/ONNX-005CED?style=flat-square&logo=onnx&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-111827?style=flat-square)
+![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white)
+
+**Web & Backend**<br />
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+
+**Databases, Cloud & Tools**<br />
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
+
+</details>
 
 ---
 
-### 🚀 Featured Projects
+<div align="center">
 
-#### 1. Matchanu — Water Condition Prediction & Edge System
-- **Recognition & Role:** **1st Place**, 5th Kasetsart University Kamphaeng Saen Innovation Contest (2026) & **TED Fellow** Competitor | ML Modeling & Hardware
-- **Overview:** Trained machine learning models to predict suitable water conditions for fish farming from sensor data (**DO, pH, temperature, turbidity**) along with hardware system work.
-- **Tech Stack:** `Python` `Machine Learning` `Sensors (DO, pH, Temp, Turbidity)` `Hardware`
+### Let's build something meaningful.
 
-#### 2. Intelligent Physical Therapy Assistant
-- **Recognition & Role:** **Presentation Round Finalist & Development Grant Recipient**, National Software Contest (NSC) 2026 | Pose Estimation & Full-Stack App
-- **Overview:** Built a physical therapy tracking application using a custom-trained **YOLOv8 Pose** model (**6,800 annotated frames**) to evaluate joint range of motion with audio feedback, paired with a **FastAPI** backend and **React 19** frontend.
-- **Tech Stack:** `Python` `YOLOv8 Pose` `FastAPI` `React 19`
+Interested in AI, computer vision, data, or end-to-end product development?<br />
+[Get in touch on LinkedIn](https://www.linkedin.com/in/arnat-mueansudjai-a126b3375/) · [Explore my repositories](https://github.com/Arnat-Mueansudjai)
 
-#### 3. AIN — Environmental & Water Monitoring System
-- **Recognition & Role:** **1st Runner-Up (Prototype Category)**, Sriracha Hackathon 2026 | **Project Lead** (Computer Vision & Hardware System Design)
-- **Overview:** Led system design focusing on computer vision and hardware architecture for environmental and water issues in the **Chonburi / EEC** region.
-- **Tech Stack:** `Computer Vision` `Hardware System Design`
-
-#### 4. Nonnumva (ครูน้ำว้า) — Multimodal AI Assistant
-- **Recognition & Role:** **Honorable Mention (รางวัลชมเชย)**, KU AI Pioneers: Forward Challenge #2 ("ผู้กล้าท้า AI #2", 2026) | AI Pipeline, Cloud Deployment & Live2D Avatar
-- **Overview:** Built an AI assistant system featuring a **Live2D** avatar and backend/inference services deployed with **FastAPI**, **React**, **Google Cloud Run**, **Cloud SQL**, and a **Tesla T4** VM running **Ollama**.
-- **Tech Stack:** `Python` `FastAPI` `React` `Ollama` `Google Cloud Run` `Cloud SQL` `Live2D`
-
-#### 5. StepAble — AI Pedestrian Navigation
-- **Recognition & Role:** Backend, Pathfinding & Computer Vision Obstacle Warning
-- **Overview:** Developed backend APIs with **FastAPI**, pathfinding algorithms, and computer vision obstacle warning features for pedestrian navigation.
-- **Tech Stack:** `Python` `FastAPI` `Pathfinding Algorithms` `Computer Vision`
-
-#### 6. Additional ML, CV, Data & Engineering Projects
-- **Facial Anti-Spoofing & Eye-Gaze Tracking API:** Built with `FastAPI`, `MediaPipe Face Landmarker`, `OpenCV`, and `MiniFAS_4.0_Strong.onnx` (`ONNX Runtime`).
-- **8-Class Visual Object Detection Benchmark:** Trained and evaluated `RT-DETR` and `Faster R-CNN` models on Kaggle.
-- **Tabular Classification & Clustering:** Built an `XGBoost` + `scikit-learn` pipeline on BRFSS 2015 data and K-means clustering pipelines.
-- **Web, Mobile & Database Systems:** Built full-stack web/mobile applications (`React`, `React Native`, `Node.js / Express`, `PHP`, `C# / .NET`) and database systems (`SQL Server`, `PostgreSQL`, `MySQL`, `MongoDB`).
-
----
-
-### 🛠️ Tech Stack & Tools
-
-#### 💻 Programming Languages
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" />
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-</p>
-
-#### 🧠 Frameworks, Libraries & ML/Data Platforms
-<p align="left">
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
-  <img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" />
-  <img src="https://img.shields.io/badge/YOLOv8-111F68?style=for-the-badge&logo=yolo&logoColor=white" />
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
-  <img src="https://img.shields.io/badge/ONNX-005CED?style=for-the-badge&logo=onnx&logoColor=white" />
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
-  <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/Ollama-111827?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Weka-6D4C41?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black" />
-  <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" />
-  <img src="https://img.shields.io/badge/Looker_Studio-4285F4?style=for-the-badge&logo=googleanalytics&logoColor=white" />
-  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
-</p>
-
-#### 🌐 Backend, Web & Mobile
-<p align="left">
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" />
-  <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
-</p>
-
-#### 🗄️ Databases & Streaming
-<p align="left">
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" />
-  <img src="https://img.shields.io/badge/DBeaver-382923?style=for-the-badge&logo=dbeaver&logoColor=white" />
-</p>
-
-#### ☁️ Cloud, DevOps & Developer Tools
-<p align="left">
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-  <img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white" />
-  <img src="https://img.shields.io/badge/WSL-4EAA25?style=for-the-badge&logo=linux&logoColor=white" />
-</p>
-
-#### 🔌 Edge Hardware
-<p align="left">
-  <img src="https://img.shields.io/badge/Raspberry_Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white" />
-  <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" />
-</p>
-
-#### 🛡️ Cybersecurity & Digital Forensics Tools
-<p align="left">
-  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" />
-  <img src="https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white" />
-  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
-  <img src="https://img.shields.io/badge/exiftool-4B5563?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/binwalk-4B5563?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/steghide-4B5563?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/MP3Stego-4B5563?style=for-the-badge" />
-</p>
+</div>
